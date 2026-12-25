@@ -3375,6 +3375,15 @@
       "alias": "Clever Lynx 32",
       "name": "Admin",
       "updated_at": "2026-10-08T07:30:05+00:00"
+    },
+    {
+      "marks": {},
+      "pin_salt": "57ae5ffbe06edb5d",
+      "pin_hash": "f16e173fb7672e27be237eb9b15cf1a47a70a62a552c21f1cf222e91e36d08d2",
+      "bits_id": "2025AB05087",
+      "name": "Vipul",
+      "cgpa": 8.8,
+      "updated_at": "2026-12-25T14:48:53+00:00"
     }
   ]
 }
